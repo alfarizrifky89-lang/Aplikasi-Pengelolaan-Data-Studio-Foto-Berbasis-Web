@@ -2,14 +2,12 @@
 Aplikasi Pengelolaan Data Studio Foto adalah aplikasi web untuk membantu admin studio foto mengelola operasional harian. Aplikasi ini menggantikan pencatatan manual paket, pelanggan, jadwal sesi, dan pembayaran dengan sistem yang rapi dalam satu tempat. Proyek mata kuliah Rekayasa Perangkat Lunak, Kelompok 5.
 
 ## Anggota Kelompok
-
-1. 
-2. Muhammad Rifky Alfariz - 202343500593
-3. 
-4. 
+1. Alfa Dryan Fardiansyah (202343500564) 
+2. Siti Aminah            (202343500565) 
+3. Muhammad Rifky Alfariz (202343500593)
+4. Reyzon Aidil Akbar     (202343500595) 
 
 ## Dokumen Proyek
-
 Semua dokumen proyek tersedia di folder [docs-final-project](docs-final-project/).
 
 1. SRS: [1 SRS.pdf](docs-final-project/1%20SRS.pdf)
