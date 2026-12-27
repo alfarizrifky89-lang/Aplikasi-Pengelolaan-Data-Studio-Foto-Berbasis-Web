@@ -16,7 +16,7 @@ Semua dokumen proyek tersedia di folder [docs-final-project](docs-final-project/
 
 3. Class Diagram: [3 Class Diagram.pdf](docs-final-project/3%20Class%20Diagram.pdf)
 
- 4-5. Activity & Sequence Diagram: [4&5 Activity Diagram.pdf](docs-final-project/4%265%20Activity%20Diagram.pdf)
+4&5. Activity & Sequence Diagram: [4&5 Activity Diagram.pdf](docs-final-project/4%265%20Activity%20Diagram.pdf)
 
 6. Deployment Diagram: [6 Deployment Diagram.pdf](docs-final-project/6%20Deployment%20Diagram.pdf)
 
