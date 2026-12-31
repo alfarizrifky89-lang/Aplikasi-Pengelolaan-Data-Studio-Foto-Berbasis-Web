@@ -1,0 +1,124 @@
+/* Desain Aplikasi Pengelolaan Data Studio Foto - ubah tampilan di berkas ini */
+:root{
+  --ink:#1b2631;          /* sidebar */
+  --ink-2:#27374a;
+  --paper:#eff1f4;        /* latar halaman */
+  --surface:#fff;
+  --line:#d9dee5;
+  --text:#1f2933;
+  --muted:#667085;
+  --accent:#0f6a73;       /* teal */
+  --accent-dark:#0a5058;
+  --bahaya:#b42318;
+}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 "Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--paper);color:var(--text)}
+a{color:var(--accent)}
+h1{margin:0 0 16px;font-size:24px;font-weight:600;letter-spacing:-.01em}
+h3{margin:24px 0 8px;font-size:17px}
+h3 small{font-weight:400;color:var(--muted)}
+
+/* ---------- Kerangka ---------- */
+.shell{display:flex;min-height:100vh}
+.side{width:224px;flex:none;background:var(--ink);color:#fff;padding:20px 0}
+.content{flex:1;min-width:0;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:12px 24px;background:var(--surface);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+main{padding:24px;flex:1}
+.content main{max-width:1200px;width:100%}
+
+.brand{display:flex;flex-direction:column;padding:0 20px 18px 62px;position:relative;font-weight:600;font-size:17px;line-height:1.2}
+.brand small{font-weight:400;font-size:12px;color:#9fb0c3}
+.brand::before{content:"";position:absolute;left:20px;top:0;width:30px;height:30px;border-radius:50%;
+  background:conic-gradient(from -15deg,
+    var(--accent) 0 40deg, transparent 40deg 90deg,
+    var(--accent) 90deg 130deg, transparent 130deg 180deg,
+    var(--accent) 180deg 220deg, transparent 220deg 270deg,
+    var(--accent) 270deg 310deg, transparent 310deg 360deg);
+  box-shadow:inset 0 0 0 7px var(--ink)}
+nav a{display:block;padding:11px 20px;color:#d5deea;text-decoration:none;border-left:4px solid transparent}
+nav a:hover{background:var(--ink-2);color:#fff}
+nav a.on{background:var(--ink-2);border-left-color:#4fc3cf;color:#fff;font-weight:600}
+
+/* ---------- Form & tombol ---------- */
+form{margin:0}
+.baris{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.stack{display:flex;flex-direction:column;gap:12px}
+.stack label{display:flex;flex-direction:column;gap:4px;font-size:14px;color:var(--muted)}
+input,select{padding:9px 10px;border:1px solid #b9c1cc;border-radius:6px;font:inherit;background:#fff;color:var(--text);min-width:0}
+input:focus,select:focus,button:focus-visible,a:focus-visible{outline:3px solid #8fd3da;outline-offset:1px}
+button,.btn-abu{background:var(--accent);color:#fff;border:0;padding:9px 16px;border-radius:6px;font:inherit;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover{background:var(--accent-dark)}
+.btn-abu{background:#e4e8ee;color:var(--text)}
+.btn-abu:hover{background:#d5dbe3}
+button.link{background:none;color:var(--accent);padding:0;text-decoration:underline}
+button.link:hover{background:none;color:var(--accent-dark)}
+button.link.bahaya,.bahaya{color:var(--bahaya)}
+button.kecil{padding:6px 10px;font-size:13px}
+.inline{display:inline;margin:0}
+.catatan{color:var(--muted);font-size:14px}
+
+/* ---------- Tabel ---------- */
+.tabel-wrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{background:#f6f8fa;font-weight:600;font-size:14px;white-space:nowrap}
+tr:last-child td,tr:last-child th{border-bottom:0}
+tr:hover td{background:#fafbfc}
+td.kosong{text-align:center;color:var(--muted);padding:22px}
+td.aksi{white-space:nowrap}
+td.aksi>*{margin-right:10px}
+tr.total th{background:#eaf4f5;font-size:15px}
+
+/* ---------- Pesan & lencana ---------- */
+.err,.ok{padding:10px 14px;border-radius:6px;margin:0 0 14px}
+.err{background:#fdecea;color:#a32b1f}
+.ok{background:#e4f4e8;color:#1d6b34}
+.badge{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;white-space:nowrap}
+.badge.warn{background:#fff1cf;color:#7a5200}
+.badge.info{background:#e1ecfa;color:#1d4f91}
+.badge.done{background:#dff2e4;color:#1d6b34}
+.badge.bad{background:#fbe3e0;color:#a32b1f}
+
+/* ---------- Dashboard ---------- */
+.ringkasan{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:12px 0}
+.box{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px}
+.box span{display:block;color:var(--muted);font-size:14px}
+.box b{font-size:26px;font-weight:600}
+
+/* ---------- Invoice ---------- */
+.invoice{max-width:900px}
+.no-invoice{font-size:20px;font-weight:600;margin:0 0 6px}
+
+/* ---------- Login / registrasi ---------- */
+.halaman-auth{display:flex;min-height:100vh;align-items:center;justify-content:center;padding:16px}
+.kartu-auth{width:100%;max-width:400px;flex:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:28px}
+.brand-auth{padding-bottom:22px;color:var(--text)}
+.brand-auth small{color:var(--muted)}
+.brand-auth::before{box-shadow:inset 0 0 0 7px var(--surface)}
+.kartu-auth h1{font-size:21px}
+.kartu-auth button{width:100%;margin-top:4px}
+
+/* ---------- Layar kecil ---------- */
+@media(max-width:760px){
+  .shell{flex-direction:column}
+  .side{width:100%;padding:12px 0 0}
+  .brand{padding-bottom:10px}
+  nav{display:flex;flex-wrap:wrap}
+  nav a{padding:10px 14px;border-left:0;border-bottom:3px solid transparent}
+  nav a.on{border-bottom-color:#4fc3cf}
+  main{padding:16px}
+  .top{padding:10px 16px}
+}
+
+/* ---------- Cetak (invoice & laporan) ---------- */
+@media print{
+  .side,.top,.noprint,form{display:none!important}
+  body{background:#fff}
+  .shell,.content{display:block}
+  main{padding:0}
+  .tabel-wrap{border:0}
+}
+
+/* logo pada kartu login */
+.brand-auth{padding-left:42px}
+.brand-auth::before{left:0}
